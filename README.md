@@ -2,11 +2,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![100% Offline](https://img.shields.io/badge/Network-Zero%20Cloud%20Upload-brightgreen.svg)](PRIVACY_ARCHITECTURE.md)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-5%20Apps%20LIVE%20%C2%B7%207--Day%20Free%20Trial-0078D4.svg)](#live-now-on-microsoft-store-windows-1011--7-day-free-trial)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-11%20Apps%20LIVE%20%C2%B7%207--Day%20Free%20Trial-0078D4.svg)](#live-now-on-microsoft-store-11-windows-apps--7-day-free-trial)
 [![Early-Tester Promo Codes](https://img.shields.io/badge/Early--Tester%20Codes-40%20GitHub%20Slots%20Open-16A34A.svg)](#early-tester-free-lifetime-promo-codes-official-microsoft-store-evaluation)
 [![itch.io Winter Sale](https://img.shields.io/badge/itch.io-Winter%20Sale%202026%20(50%25%20Off)-FA5C5C.svg)](https://itch.io/s/251180/air-gapped-offline-tools-winter-sale-2026-50-off-2499-bundle)
 
-**Stop uploading sensitive PDFs, bank statements, packet captures, medical DICOM scans, or client subtitles to ad-heavy cloud converters.**
+**Stop uploading sensitive PDFs, scanned IDs, photos, spreadsheets, bank statements, packet captures, medical DICOM scans, or client subtitles to ad-heavy cloud converters.**
 
 Jintao Studio builds lightweight, **100% offline, zero-upload Windows desktop & browser utilities** signed and distributed through the **Microsoft Store** (no unsigned `.zip` SmartScreen warnings, **7-Day Full Free Trial** with zero credit card friction, and **one-time perpetual ownership** — zero recurring monthly SaaS fees).
 
@@ -23,9 +23,22 @@ Jintao Studio builds lightweight, **100% offline, zero-upload Windows desktop & 
 
 ---
 
-## Live Now on Microsoft Store (Windows 10/11 · 7-Day Free Trial)
+## Live Now on Microsoft Store (11 Windows Apps · 7-Day Free Trial)
 
-All **5** flagship utilities below are **LIVE on Microsoft Store** across 240 markets with an active **7-Day Full Free Trial** (full functionality, zero forced watermarks):
+All **11** utilities below are **LIVE on Microsoft Store** across 240 markets with an active **7-Day Full Free Trial** (full functionality, zero forced watermarks):
+
+### Everyday Windows 10/11 Offline Utilities (6 LIVE Now · `$6.99` One-Time)
+
+| Utility | Core Problem Solved Offline | Pricing | Microsoft Store (7-Day Free Trial) |
+| :--- | :--- | :---: | :--- |
+| **PaperBind PDF Local** | Merge mixed PDFs & scanned JPG/PNGs, shrink under strict `<1 MB / <2 MB / <5 MB` portal caps (Never-Enlarge guarantee), split ranges to ZIP & wet-ink sign | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9NTN6HLPH3V9)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9NTN6HLPH3V9) |
+| **ZipVault Local** | Extract `.ZIP` / `.TAR.GZ` / `.TGZ` in RAM with storage treemap & Zip-Slip shield, purge `.DS_Store`/`__MACOSX`/`Thumbs.db` junk, WinZip AE-2 AES-256 encrypt & split 8/10/25 MB parts | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9N6D36868GXK)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9N6D36868GXK) |
+| **DupeSweep Local** | Streaming SHA-256 + 64-bit perceptual dHash duplicate & burst photo matcher, interactive disk treemap & reversible Quarantine-ZIP undo vault | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9NKM35GGX68S)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9NKM35GGX68S) |
+| **PixelBatch Local** | Batch convert WebP/PNG/JPG/SVG offline, binary-search exact `<=100 KB / 200 KB / 500 KB` caps, upright-safe EXIF GPS scrubbing & multi-size Windows `.ICO` packager | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9MVQFF98JV70)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9MVQFF98JV70) |
+| **GifClip Studio Local** | Trim & crop screen recordings into `<8 MB` / `<10 MB` 256-color GIFs with Floyd-Steinberg quantization or extract HD PNG frame bursts to ZIP | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9NZ63C29WJLX)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9NZ63C29WJLX) |
+| **ScanBind Local** | Batch-convert scanned JPG/PNG/WebP photos to letter/A4 PDF with automatic upright EXIF baking, or render multi-page PDFs to 150–300 DPI PNG/JPG ZIP offline | `$6.99` once | [![Microsoft Store](https://img.shields.io/badge/MS%20Store-7--Day%20Trial-0078D4.svg)](https://apps.microsoft.com/detail/9N3P7Q3LLZ43)<br>[**Start 7-Day Free Trial →**](https://apps.microsoft.com/detail/9N3P7Q3LLZ43) |
+
+### Specialized Pro & Compliance Suites (5 LIVE Now)
 
 | Utility | Core Problem Solved Offline | Pricing | Microsoft Store (7-Day Free Trial) & itch.io |
 | :--- | :--- | :---: | :--- |
@@ -41,7 +54,7 @@ All **5** flagship utilities below are **LIVE on Microsoft Store** across 240 ma
 
 ## Early-Tester Free Lifetime Promo Codes (Official Microsoft Store Evaluation)
 
-We reserved **40 official single-use Microsoft Store lifetime evaluation codes** (**8 per LIVE app**, drawn from our 125-code Partner Center release pool) specifically for **GitHub Early Testers** — developers, sysadmins, security engineers, bookkeepers, medical researchers, and video editors who want to test these air-gapped tools on real or synthetic workflows and report edge-case bugs.
+We reserved **40 official single-use Microsoft Store lifetime evaluation codes** (**8 per Pro LIVE app**, drawn from our 125-code Partner Center release pool) specifically for **GitHub Early Testers** — developers, sysadmins, security engineers, bookkeepers, medical researchers, and video editors who want to test these air-gapped tools on real or synthetic workflows and report edge-case bugs.
 
 | LIVE App | Retail Price | GitHub Early-Tester Allocation | 1-Click Request |
 | :--- | :---: | :---: | :--- |
@@ -58,21 +71,13 @@ We reserved **40 official single-use Microsoft Store lifetime evaluation codes**
 
 ---
 
-## In Microsoft Store Certification Wave (9 Offline Utilities · 7-Day Free Trial)
-
-Built for high-frequency everyday Windows 10/11 tasks without cloud upload limits or subscriptions — all **9** utilities below are submitted to Microsoft Store certification with a **7-Day Full Free Trial** and one-time buyout:
+## Final 3 Utilities In Microsoft Store Certification (7-Day Free Trial)
 
 | Utility | Core Workflow Solved Offline | Pricing & Trial | Microsoft Store ID |
 | :--- | :--- | :---: | :--- |
 | **RedactTable Local** | True 200 DPI pixel burn-in PDF redaction (zero selectable hidden text) + leading-zero-safe PDF table to `.xlsx`/CSV | **7-Day Free Trial** · `$9.99` once | [`9NDPNT8G2T5D`](https://apps.microsoft.com/detail/9NDPNT8G2T5D) · [itch.io](https://jintaoauto.itch.io/redacttable-local) |
-| **PaperBind PDF Local** | Merge mixed PDFs & scanned JPG/PNGs, shrink under strict `<1 MB / <2 MB / <5 MB` portal caps (Never-Enlarge guarantee), split ranges to ZIP & wet-ink sign | **7-Day Free Trial** · `$6.99` once | [`9NTN6HLPH3V9`](https://apps.microsoft.com/detail/9NTN6HLPH3V9) |
 | **SnapStep Studio Local** | Auto-renumbering `1-2-3` screenshot callouts, true destructive pixel-block redaction, scrolling capture stitcher & 1-click Step-Guide SOP PDF export | **7-Day Free Trial** · `$7.99` once | [`9NKTL4ZJWVK8`](https://apps.microsoft.com/detail/9NKTL4ZJWVK8) |
-| **ZipVault Local** | Extract `.ZIP` / `.TAR.GZ` / `.TGZ` in RAM with storage treemap & Zip-Slip shield, purge `.DS_Store`/`__MACOSX`/`Thumbs.db` junk, WinZip AE-2 AES-256 encrypt & split 8/10/25 MB email parts | **7-Day Free Trial** · `$6.99` once | [`9N6D36868GXK`](https://apps.microsoft.com/detail/9N6D36868GXK) |
-| **DupeSweep Local** | Streaming SHA-256 + 64-bit perceptual dHash duplicate & burst photo matcher, interactive disk treemap & reversible Quarantine-ZIP undo vault | **7-Day Free Trial** · `$6.99` once | [`9NKM35GGX68S`](https://apps.microsoft.com/detail/9NKM35GGX68S) |
 | **SheetBind Local** | Batch-merge 50+ `.xlsx` & `.csv` files with header-drift alignment, split `1M+`-row sheets past Excel's limit, deduplicate & lock leading zeros (`00482`) / 20-digit IDs as text | **7-Day Free Trial** · `$6.99` once | [`9NXQJ8WQHFL1`](https://apps.microsoft.com/detail/9NXQJ8WQHFL1) |
-| **PixelBatch Local** | Batch convert WebP/PNG/JPG/SVG offline, binary-search exact `<=100 KB / 200 KB / 500 KB` caps, upright-safe EXIF GPS scrubbing & multi-size Windows `.ICO` packager | **7-Day Free Trial** · `$6.99` once | [`9MVQFF98JV70`](https://apps.microsoft.com/detail/9MVQFF98JV70) |
-| **GifClip Studio Local** | Trim & crop screen recordings into `<8 MB` / `<10 MB` 256-color GIFs with Floyd-Steinberg quantization or extract HD PNG frame bursts to ZIP | **7-Day Free Trial** · `$6.99` once | [`9NZ63C29WJLX`](https://apps.microsoft.com/detail/9NZ63C29WJLX) |
-| **ScanBind Local** | Batch-convert scanned JPG/PNG/WebP photos to letter/A4 PDF with automatic upright EXIF baking, or render multi-page PDFs to 150–300 DPI PNG/JPG ZIP completely offline | **7-Day Free Trial** · `$6.99` once | [`9N3P7Q3LLZ43`](https://apps.microsoft.com/detail/9N3P7Q3LLZ43) |
 
 Additional standalone offline tools available in the [itch.io Winter Sale 2026](https://itch.io/s/251180/air-gapped-offline-tools-winter-sale-2026-50-off-2499-bundle):
 - **[HarScrub Local](https://jintaoauto.itch.io/harscrub-local)** — HAR 1.2 waterfall performance analyzer & deterministic Bearer/JWT/Cookie secret scrubber.
